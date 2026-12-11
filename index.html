@@ -29,6 +29,12 @@
   .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
   .chip{font-size:13px;border:1px solid var(--line);border-radius:99px;padding:3px 10px;color:#45443f;background:#faf9f6}
   .flow{font-size:15px;background:var(--acc2);border-radius:10px;padding:10px 14px;margin:8px 0 12px;color:#24433a}
+  .gallery{display:grid;gap:18px}
+  .site{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+  .shots{display:grid;grid-template-columns:1fr 23%;gap:12px;align-items:start}
+  .shots img{width:100%;display:block;border-radius:10px;border:1px solid var(--line)}
+  .shots .mob{aspect-ratio:390/844;object-fit:cover;object-position:top}
+  .site figcaption{margin-top:12px;font-size:15px;color:#3a3a36}
   footer{margin-top:56px;font-size:14px;color:var(--mute)}
 </style>
 </head>
@@ -73,22 +79,32 @@
 </div>
 
 <h2>Сайти й лендінги</h2>
-<div class="case">
-  <h3>Сайти, які я зробила</h3>
-  <div class="meta">структура, тексти, дизайн, заявки й публікація</div>
-  <p class="k">Живі сайти клієнтів:</p>
-  <ul class="links">
-    <li><a href="https://horianka.com.ua" target="_blank" rel="noopener">horianka.com.ua</a> — міні-готель біля Буковеля</li>
-    <li><a href="https://karpatska-forel.com.ua" target="_blank" rel="noopener">karpatska-forel.com.ua</a> — приватна садиба у Сваляві</li>
-    <li><a href="https://tuttofare-roma.it" target="_blank" rel="noopener">tuttofare-roma.it</a> — ремонтна компанія в Римі (італійською)</li>
-  </ul>
-  <p class="k">Прототипи:</p>
-  <ul class="links">
-    <li><a href="https://ananinalist-maker.github.io/proto-ruteniya-forest/" target="_blank" rel="noopener">Рутенія</a> — міні-готель у Сваляві</li>
-    <li><a href="https://ananinalist-maker.github.io/proto-yandrusi/" target="_blank" rel="noopener">Яндрусі</a> — готель у Кам'янці-Подільському</li>
-    <li><a href="https://ananinalist-maker.github.io/proto-romantic/" target="_blank" rel="noopener">Romantic Guest House</a> — гостьовий дім</li>
-    <li><a href="https://ananinalist-maker.github.io/proto-zlahoda/" target="_blank" rel="noopener">Садиба Злагода</a> — Яблуниця</li>
-  </ul>
+<p style="margin-bottom:14px;color:#3a3a36">Структура, тексти, дизайн, форми заявок і публікація. Десктопна й мобільна версії.</p>
+<div class="gallery">
+  <figure class="site">
+    <div class="shots"><img class="dsk" src="img/horianka-d.jpg" alt="Горянка, десктоп" loading="lazy"><img class="mob" src="img/horianka-m.jpg" alt="Горянка, мобільна версія" loading="lazy"></div>
+    <figcaption><b>Горянка</b> — міні-готель біля Буковеля</figcaption>
+  </figure>
+  <figure class="site">
+    <div class="shots"><img class="dsk" src="img/forel-d.jpg" alt="Карпатська Форель, десктоп" loading="lazy"><img class="mob" src="img/forel-m.jpg" alt="Карпатська Форель, мобільна версія" loading="lazy"></div>
+    <figcaption><b>Карпатська Форель</b> — приватна садиба у Сваляві</figcaption>
+  </figure>
+  <figure class="site">
+    <div class="shots"><img class="dsk" src="img/tuttofare-d.jpg" alt="Tuttofare, десктоп" loading="lazy"><img class="mob" src="img/tuttofare-m.jpg" alt="Tuttofare, мобільна версія" loading="lazy"></div>
+    <figcaption><b>Tuttofare</b> — ремонтна компанія в Римі, італійською</figcaption>
+  </figure>
+  <figure class="site">
+    <div class="shots"><img class="dsk" src="img/abiturient-d.jpg" alt="Абітурієнт, десктоп" loading="lazy"><img class="mob" src="img/abiturient-m.jpg" alt="Абітурієнт, мобільна версія" loading="lazy"></div>
+    <figcaption><b>Абітурієнт</b> — навчальний центр у Винниках: англійська, математика, НМТ</figcaption>
+  </figure>
+  <figure class="site">
+    <div class="shots"><img class="dsk" src="img/ruteniya-d.jpg" alt="Рутенія, десктоп" loading="lazy"><img class="mob" src="img/ruteniya-m.jpg" alt="Рутенія, мобільна версія" loading="lazy"></div>
+    <figcaption><b>Рутенія</b> — міні-готель на Закарпатті</figcaption>
+  </figure>
+  <figure class="site">
+    <div class="shots"><img class="dsk" src="img/yandrusi-d.jpg" alt="Яндрусі, десктоп" loading="lazy"><img class="mob" src="img/yandrusi-m.jpg" alt="Яндрусі, мобільна версія" loading="lazy"></div>
+    <figcaption><b>Яндрусі</b> — міні-готель у Кам'янці-Подільському</figcaption>
+  </figure>
 </div>
 
 <h2>Навчання</h2>
